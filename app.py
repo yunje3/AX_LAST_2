@@ -72,8 +72,19 @@ def inject_css() -> None:
             background: linear-gradient(90deg, var(--blue), var(--green));
         }
 
-        #MainMenu, footer, header[data-testid="stHeader"] {
+        #MainMenu, footer {
             visibility: hidden;
+        }
+
+        header[data-testid="stHeader"] {
+            background: transparent;
+        }
+
+        header[data-testid="stHeader"] button {
+            color: #e5eef9;
+            background: rgba(15, 27, 46, 0.72);
+            border: 1px solid rgba(148, 163, 184, 0.18);
+            border-radius: 10px;
         }
 
         h1, h2, h3 {
@@ -866,6 +877,7 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
 
 
 
